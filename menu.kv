@@ -1,0 +1,85 @@
+<WelcomeScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        canvas.before:
+            Color:
+                rgba: 0.05, 0.05, 0.05, 1
+            Rectangle:
+                pos: self.pos
+                size: self.size
+        Image:
+            source: 'logo.png'
+            size_hint_y: 0.5
+            allow_stretch: True
+            keep_ratio: True
+        Label:
+            text: "Restaurante Nanami"
+            font_size: '35sp'
+            bold: True
+            color: 0, 0.7, 1, 1
+        Button:
+            text: "VER MENÚ"
+            size_hint: (0.6, 0.1)
+            pos_hint: {'center_x': 0.5}
+            background_normal: ''
+            background_color: 0, 0.7, 0.4, 1
+            font_size: '20sp'
+            bold: True
+            on_release: root.manager.current = 'categories'
+
+<CategoriesScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        padding: 20
+        spacing: 15
+        canvas.before:
+            Color:
+                rgba: 0.1, 0.1, 0.1, 1
+            Rectangle:
+                pos: self.pos
+                size: self.size
+        Label:
+            text: "NUESTRAS CATEGORÍAS"
+            size_hint_y: 0.1
+            font_size: '24sp'
+            bold: True
+        ScrollView:
+            BoxLayout:
+                id: container
+                orientation: 'vertical'
+                size_hint_y: None
+                height: self.minimum_height
+                spacing: 10  
+        Button:
+            text: "VOLVER"
+            size_hint_y: 0.1
+            background_color: 0.8, 0.2, 0.2, 1  
+            on_release: root.manager.current = 'welcome'
+
+<ProductsScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        padding: 20
+        canvas.before:
+            Color:
+                rgba: 0.05, 0.05, 0.05, 1
+            Rectangle:
+                pos: self.pos
+                size: self.size
+        Label:
+            id: category_title
+            text: ""
+            size_hint_y: 0.15
+            font_size: '28sp'
+            color: 0, 1, 0.5, 1
+        ScrollView:
+            BoxLayout:
+                id: product_list
+                orientation: 'vertical'
+                size_hint_y: None
+                height: self.minimum_height
+                spacing: 10
+        Button:
+            text: "REGRESAR"
+            size_hint_y: 0.1
+            on_release: root.manager.current = 'categories'
