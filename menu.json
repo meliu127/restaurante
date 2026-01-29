@@ -1,0 +1,29 @@
+[
+    {"nombre": "Baleadas Sencillas", "precio": 25.00, "categoria": "Comidas"},
+    {"nombre": "Pollo con Tajadas", "precio": 100.00, "categoria": "Comidas"},
+    {"nombre": "Sopa de Caracol", "precio": 150.00, "categoria": "Comidas"},
+    {"nombre": "Tapado Olanchano", "precio": 180.00, "categoria": "Comidas"},
+    {"nombre": "Nacatamales", "precio": 45.00, "categoria": "Comidas"},
+    {"nombre": "Pescado Frito Lago", "precio": 160.00, "categoria": "Comidas"},
+
+    {"nombre": "Hamburguesa con Queso", "precio": 85.00, "categoria": "Comida Rápida"},
+    {"nombre": "Papas Fritas Grandes", "precio": 45.00, "categoria": "Comida Rápida"},
+    {"nombre": "Pizza Personal", "precio": 95.00, "categoria": "Comida Rápida"},
+    {"nombre": "Hot Dog Gigante", "precio": 50.00, "categoria": "Comida Rápida"},
+    {"nombre": "Alitas de Pollo (6)", "precio": 120.00, "categoria": "Comida Rápida"},
+    {"nombre": "Tacos Mexicanos", "precio": 90.00, "categoria": "Comida Rápida"},
+
+    {"nombre": "Horchata", "precio": 25.00, "categoria": "Bebidas"},
+    {"nombre": "Jamaica", "precio": 25.00, "categoria": "Bebidas"},
+    {"nombre": "Chocolate Caliente", "precio": 30.00, "categoria": "Bebidas"},
+    {"nombre": "Café de Palo", "precio": 20.00, "categoria": "Bebidas"},
+    {"nombre": "Refresco de Lata", "precio": 25.00, "categoria": "Bebidas"},
+    {"nombre": "Licuado de Frutas", "precio": 45.00, "categoria": "Bebidas"},
+
+    {"nombre": "Pastel de 3 Leches", "precio": 60.00, "categoria": "Postres"},
+    {"nombre": "Arroz con Leche", "precio": 35.00, "categoria": "Postres"},
+    {"nombre": "Panqueques", "precio": 40.00, "categoria": "Postres"},
+    {"nombre": "Flan de Coco", "precio": 45.00, "categoria": "Postres"},
+    {"nombre": "Torrejas", "precio": 30.00, "categoria": "Postres"},
+    {"nombre": "Espumillas", "precio": 20.00, "categoria": "Postres"}
+]
